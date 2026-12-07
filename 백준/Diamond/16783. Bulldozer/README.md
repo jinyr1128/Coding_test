@@ -1,18 +1,18 @@
 # [Diamond II] Bulldozer - 16783 
 
-[문제 링크](https://www.acmicpc.net/problem/16783) 
+[문제 링크](https://acmicpc.net/problem/16783) 
 
 ### 성능 요약
 
-메모리: 33688 KB, 시간: 1616 ms
+메모리: 25812 KB, 시간: 422 ms, 언어: C++17, 점수: 100점
 
 ### 분류
 
-자료 구조, 정렬, 기하학, 세그먼트 트리, 스위핑, 최대 부분 배열 문제, bulldozer 트릭
+Bulldozer 트릭, 자료 구조, 기하학, 최대 부분 배열 문제, 세그먼트 트리, 정렬, 스위핑
 
 ### 제출 일자
 
-2025년 8월 31일 14:26:01
+2026년 12월 07일 13:04:04
 
 ### 문제 설명
 
@@ -33,17 +33,49 @@
  <p>Read the following data from the standard input.</p>
 
 <ul>
-	<li>The first line of input contains an integer N, the number of spots where we can take gold or rock.</li>
-	<li>The i-th line (1 ≤ i ≤ N) of the following N lines contains three space separated integers X<sub>i</sub>, Y<sub>i</sub>, W<sub>i</sub>.
-	<ul>
-		<li>If W<sub>i</sub> ≥ 1, the i-th spot (X<sub>i</sub>, Y<sub>i</sub>) has gold. When we mine it once, we obtain gold of value V<sub>i</sub> = W<sub>i</sub>.</li>
-		<li>If W<sub>i</sub> ≤ −1, the i-th spot (X<sub>i</sub>, Y<sub>i</sub>) has rock. When we mine it once, we obtain rock, and the cost to discard it is C<sub>i</sub> = −W<sub>i</sub>.</li>
-		<li>W<sub>i</sub> ≠ 0 is satisfied.</li>
-	</ul>
-	</li>
+<li>The first line of input contains an integer N, the number of spots where we can take gold or rock.</li>
+<li>The i-th line (1 ≤ i ≤ N) of the following N lines contains three space separated integers X<sub>i</sub>, Y<sub>i</sub>, W<sub>i</sub>.
+<ul>
+<li>If W<sub>i</sub> ≥ 1, the i-th spot (X<sub>i</sub>, Y<sub>i</sub>) has gold. When we mine it once, we obtain gold of value V<sub>i</sub> = W<sub>i</sub>.</li>
+<li>If W<sub>i</sub> ≤ −1, the i-th spot (X<sub>i</sub>, Y<sub>i</sub>) has rock. When we mine it once, we obtain rock, and the cost to discard it is C<sub>i</sub> = −W<sub>i</sub>.</li>
+<li>W<sub>i</sub> ≠ 0 is satisfied.</li>
+</ul>
+</li>
 </ul>
 
 ### 출력 
 
  <p>Write one line to the standard output. The output contains the maximum profit of JOI Kingdom.</p>
+
+### 서브태스크 1 (5점)
+
+<ul>
+<li>N ≤ 100.</li>
+<li>Y<sub>i</sub> = 0 (1 ≤ i ≤ N). In other words, all spots lie on the x-axis.</li>
+</ul>
+
+### 서브태스크 2 (20점)
+
+<ul>
+<li>N ≤ 100.</li>
+<li>No three distinct spots lie on a line.</li>
+<li>Let L be a line on the xy-plane passing through two distinct spots. Let L′ be another line, different from L, on the xy-plane passing through two distinct spots. Then, L and L′ are not parallel to each other.</li>
+</ul>
+
+### 서브태스크 3 (35점)
+
+<ul>
+<li>No three distinct spots lie on a line.</li>
+<li>Let L be a line on the xy-plane passing through two distinct spots. Let L′ be another line, different from L, on the xy-plane passing through two distinct spots. Then, L and L′ are not parallel to each other.</li>
+</ul>
+
+### 서브태스크 4 (20점)
+
+<ul>
+<li>No three distinct spots lie on a line.</li>
+</ul>
+
+### 서브태스크 5 (20점)
+
+<p>There are no additional constraints.</p>
 
